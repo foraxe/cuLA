@@ -1,0 +1,31 @@
+cula/kda/cp_overlap.py
+  s_4ac95c6dc65f18::t_4694fba6ce8bb5 367-379,389,413,465,1031-1038
+tests/test_cp_predecessor_nvshmem.py
+  s_4ac95c6dc65f18::t_d1957f8dc3ec64 93-98
+benchmarks/check_cp_nvshmem_signal_capability.py
+  s_4ac95c6dc65f18::t_5106282ceff174 17-20
+  s_4ac95c6dc65f18::t_d1957f8dc3ec64 1-16,21-62,64-69
+  s_4ac95c6dc65f18::t_425ad1e43bbfa2 63
+benchmarks/check_cp_nvshmem_graph.py
+  s_4ac95c6dc65f18::t_203fd046045ee3 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "15a07d772afcc2a192c61615d3379a90ae821b4c",
+  "prompts": {},
+  "sessions": {
+    "s_4ac95c6dc65f18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb2e-1986-7c12-9e3c-15c7a193981b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "foraxe <73625538+foraxe@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_203fd046045ee3": 3,
+    "t_5106282ceff174": 3
+  }
+}
