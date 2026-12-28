@@ -1,0 +1,21 @@
+benchmarks/bench_cp_predecessor_nvshmem.py
+  s_b48477c1b9535c::t_00b1a517b94b01 9,52-55
+benchmarks/check_cp_predecessor_nvshmem.py
+  s_b48477c1b9535c::t_648abd9768cf41 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "63ab66de87e1ccc175185803d65ef7ac531ef0ca",
+  "prompts": {},
+  "sessions": {
+    "s_b48477c1b9535c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b5d9-e8f7-7682-b515-3505ebde756a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

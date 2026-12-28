@@ -1,0 +1,587 @@
+.coderabbit.yaml
+  s_b48477c1b9535c::t_c03acd4bf69d48 1-32
+.github/workflows/build-release.yml
+  s_b48477c1b9535c::t_229812c21b006c 1,15-16,23-26,28-29,33,38,40,42,45,48,50-53,58,69,77
+BENCHMARK_A100.md
+  s_b48477c1b9535c::t_f2351c2126a0c6 1-66
+BENCHMARK_A100_KDA_DECODE.md
+  s_b48477c1b9535c::t_8352d8fa9d3662 1-55
+BENCHMARK_GB200.md
+  s_b48477c1b9535c::t_96cf90806209f4 13-16,61,64,136
+BENCHMARK_GB200_CUDA_130.md
+  s_b48477c1b9535c::t_f3c344808c9cd1 13-16,61,64,136
+BENCHMARK_GB300.md
+  s_b48477c1b9535c::t_abb0bb5f1c5e1b 13-16,61,64,136,167
+BENCHMARK_H200.md
+  s_b48477c1b9535c::t_230bd14e875886 3,5,9-10,12,14-113,118
+README.md
+  s_b48477c1b9535c::t_57a691fad7bd86 7,15,23,29,31,33,43-45,48-49,52,55-57,59-61,66,69,74,76-103,107,112-114,121-122,139-140,179-185,191,199,205-206,208-213,217-219,222-224,230-245,247-248,276,286,300,308
+RECOMMENDED_CODING_STYLE.md
+  s_b48477c1b9535c::t_7d5c7d4e4b5a3b 3-65
+REPO_LAYOUT.md
+  s_b48477c1b9535c::t_197d6a34bfcb79 7,9,11-14,16-27,29-52,54-63,73-79
+USAGE.md
+  s_b48477c1b9535c::t_7a4b75483af019 7-69,72,76-78,80-84,94-127,129-132,138,143-146,149-150,153,158-159,163,165,171,183,185,188,202-203,209-237,239
+benchmarks/bench_cake_vs_flashkda_cp.py
+  s_b48477c1b9535c::t_c0bb5d94897775 1-199
+benchmarks/bench_cp_predecessor_nvshmem.py
+  s_b48477c1b9535c::t_d04cd5fee0a52c 9-10
+benchmarks/bench_csa_cp_reuse.py
+  s_b48477c1b9535c::t_819bc43c9aa5a1 1-333
+benchmarks/bench_csa_cp_windows.py
+  s_b48477c1b9535c::t_b4d75a3e5cd9ba 1-271
+benchmarks/bench_csa_layout_matrix.py
+  s_b48477c1b9535c::t_d14a903af25be9 1-155
+benchmarks/bench_full_csa_cp.py
+  s_b48477c1b9535c::t_678c8afc3b2702 1-999
+benchmarks/bench_fused_kda_conv_mtp.py
+  s_b48477c1b9535c::t_440190c1049fa7 1-679
+benchmarks/bench_gdn2_prefill.py
+  s_b48477c1b9535c::t_a235d975c92823 1-520
+benchmarks/bench_hybrid_cp_emulation.py
+  s_b48477c1b9535c::t_7793b9a3445f32 1-18
+benchmarks/bench_hybrid_kda_dsa_e2e.py
+  s_b48477c1b9535c::t_743406ed3f1b47 1-18
+benchmarks/bench_index_pool_cp.py
+  s_b48477c1b9535c::t_7cc1511f686a4a 1-350
+benchmarks/bench_kda_bwd_wy_dqkg_sm90.py
+  s_b48477c1b9535c::t_cb38d81f09c95f 17-18,21-22,25-26,28-31,41-46,52-54,57-71,73-105,109,111-159,161-167,169-180,184,187-191,194,198-219,222-325,329-339,341-346,352-355,363-373,377-378,381-395,397-398,407-410,418-428,432-433,436,438-440,447-460,469-475,478-479,482-485,487-488,491-492,494-495,499-502,504-505,508-509,511-512,521-523,531-534,538,540-542,544-548,551-553,555-556,559,561-562,566-573,576-580,582-583,585-586,588-589,591,593
+benchmarks/bench_kda_independent_shards.py
+  s_b48477c1b9535c::t_58f63f1e8f35c4 1-174
+benchmarks/bench_kda_sm90_cp.py
+  s_b48477c1b9535c::t_11b8f7f12942b3 3,6,8-10,13,16,29,32,35-37,40,42,47,49-50,53,56-64,68-75,78-92,96-100,103,107,109,118,138-152,162,164-167,169,177-179,181,183-184,186,188-190,196,199-200,206-208
+benchmarks/bench_kda_sm90_prefill.py
+  s_b48477c1b9535c::t_c779abcfefd9b0 17,19-21,24-25,29,31-32,35,38,47,61-65,91,96,114-160,163,166,170-171,176,184,191,194,200-201,203,207,215,221,223-225,234,236,239,242,246,250,252,255,258,262,268,276-278,280,283-286,298,300-301,317
+benchmarks/bench_kimi_cp_e2e.py
+  s_b48477c1b9535c::t_1e9d5a928f68e0 1-18
+benchmarks/bench_la_decode_vs_fla.py
+  s_b48477c1b9535c::t_f5b2ce349b20cc 32-33,61,186
+benchmarks/bench_lightning_attn_prefill.py
+  s_b48477c1b9535c::t_9850ee3b2e7fa9 17,26,29,32,35,38,59,728-731,743-746,748,860,870
+benchmarks/bench_recompute_wu.py
+  s_b48477c1b9535c::t_fdf6386d4cfe34 47,109-120
+benchmarks/bench_thd_transport.py
+  s_b48477c1b9535c::t_3cae308f615519 1-219
+benchmarks/calibrate_thd_selection.py
+  s_b48477c1b9535c::t_dae6637eb9e8da 1-188
+benchmarks/check_cp_predecessor_nvshmem.py
+  s_b48477c1b9535c::t_681b414f5bf1cb 8
+benchmarks/check_csa_cp_selection.py
+  s_b48477c1b9535c::t_e2a091cb0ac76c 1-127
+benchmarks/cp_layouts.py
+  s_b48477c1b9535c::t_f35efa6aa418f6 1-37
+benchmarks/fit_thd_transport.py
+  s_b48477c1b9535c::t_5c0f3f5c82f2df 1-2,4,6-7,11,18-30,32,34-70,72-75,77-90,92-101,103-110,112-127,130-140
+benchmarks/large_cp_emulation/README.md
+  s_b48477c1b9535c::t_babcdeff1485d9 1-33
+benchmarks/large_cp_emulation/__init__.py
+  s_b48477c1b9535c::t_5c2fefb5cea406 1-17
+benchmarks/large_cp_emulation/bench_components.py
+  s_b48477c1b9535c::t_5f6bc93eceda16 1-222
+benchmarks/large_cp_emulation/bench_dsa_layout.py
+  s_b48477c1b9535c::t_df9d24867e0976 1-325
+benchmarks/large_cp_emulation/bench_hybrid.py
+  s_b48477c1b9535c::t_ae262f27b8ce06 1-728
+benchmarks/large_cp_emulation/bench_kda.py
+  s_b48477c1b9535c::t_b3697ea3b5023b 1-185
+benchmarks/large_cp_emulation/bench_thd_planner.py
+  s_b48477c1b9535c::t_7523a0277ecd2f 1-41
+benchmarks/large_cp_emulation/query_layout.py
+  s_b48477c1b9535c::t_b8f0838e02dcdc 1-203
+benchmarks/large_cp_emulation/topology.py
+  s_b48477c1b9535c::t_6f29a918cc115b 1-109
+benchmarks/large_cp_emulation/transport.py
+  s_b48477c1b9535c::t_50a4c0995333f3 1-132
+benchmarks/large_cp_emulation/workload.py
+  s_b48477c1b9535c::t_85c427e6bcaf1b 1-60
+benchmarks/profiles/README.md
+  s_b48477c1b9535c::t_5c61068f214023 1-34
+benchmarks/profiles/thd_selection_b300_cp8.json
+  s_b48477c1b9535c::t_cb4e716b7e72a1 1-800
+benchmarks/profiles/thd_selection_h20_cp16.json
+  s_b48477c1b9535c::t_666932c9fc0eba 1-1168
+benchmarks/stress_kda_sm100_cutedsl_determinism.py
+  s_b48477c1b9535c::t_6938f7da4ce6bf 1-131
+benchmarks/summarize_csa_layout_matrix.py
+  s_b48477c1b9535c::t_da772a61be8ac5 1-136
+benchmarks/thd_1m_cases.py
+  s_b48477c1b9535c::t_6a3c21179cafba 1-259
+benchmarks/utils.py
+  s_b48477c1b9535c::t_75075dd2fa0952 118,120-125,132,449,472
+cula/_device.py
+  s_b48477c1b9535c::t_c758323634cbd8 1-21
+cula/_metadata.py
+  s_b48477c1b9535c::t_9f2c974091260b 1-79
+cula/_vendor/fla/LICENSE
+  s_b48477c1b9535c::t_ba23060a34537f 1-21
+cula/_vendor/fla/README.md
+  s_b48477c1b9535c::t_a2abb94ee93f2c 1-15
+cula/_vendor/fla/modules/l2norm.py
+  s_b48477c1b9535c::t_9b00df2162291c 1,3-6,12-36,39-43,48-51,55-76,78-80,82-83,86-108,110-174,177-222
+cula/_vendor/fla/ops/common/chunk_delta_h.py
+  s_b48477c1b9535c::t_f5f6171f7f7cb1 1-804
+cula/_vendor/fla/ops/cp/__init__.py
+  s_b48477c1b9535c::t_6ffc2930c902e8 1-8
+cula/_vendor/fla/ops/cp/chunk_delta_h.py
+  s_b48477c1b9535c::t_6f3809927edfe5 1-6,8,10,12-15,17-19,21-22,25-30,32-328,330-468,470-998
+cula/_vendor/fla/ops/cp/comm.py
+  s_b48477c1b9535c::t_7745c066c78d63 1-38
+cula/_vendor/fla/ops/cp/context.py
+  s_b48477c1b9535c::t_9290b0ec18d83a 1-173
+cula/_vendor/fla/ops/gla/chunk.py
+  s_b48477c1b9535c::t_193a852c72242d 1-7,12-15,17-21,23,26-27,29,31,38,41-42,45-46,49-51,53,55-73,75-83,85-105,108-116,118-139,142-143,145,147,154-156,159
+cula/_vendor/fla/ops/kda/chunk_intra.py
+  s_b48477c1b9535c::t_2239751f1d561c 1-6,12-17,19-22,25-28,31-32,36,39-41,44,49-50,52-63,65-74,84-89,96,98-99,101,103-104,106,108,111-113,118-119,124-128,131-138,142-146,149-153,155-163,166-170,173-177,179-197,199-202,206-211,216-223,229-232,238-281,283,286,289,294-296,300-302,306-309,312-450,452-475,477-578,580-705,707-802,806,808-811,814,818-820,822,824,826-883,886,890-895,897-900,902
+cula/_vendor/fla/ops/kda/chunk_intra_token_parallel.py
+  s_b48477c1b9535c::t_7b274fee786a40 1-6,12-13,17,20-30,33,36-38,40-60,62-124,126-147,149,152-164,166,169-171,173
+cula/_vendor/fla/ops/kda/gate.py
+  s_b48477c1b9535c::t_1eb30c9f9e686f 1-7,11-36,44,47,49-68,70-78,80-81,83-86,88-90,93-103,105-165,167-172,174-191,193-249,253-256,259
+cula/_vendor/fla/ops/kda/wy_fast.py
+  s_b48477c1b9535c::t_9beb0495c47def 1-6,12-15,21,25,36-37,40,44-45,48,51-72,74,77,80-86,88-92,94-110,112-113,116-124,126-130,132-134,136-146,157-158,161,165-168
+cula/_vendor/fla/ops/utils/__init__.py
+  s_b48477c1b9535c::t_4bf955dc3873d3 1-9
+cula/_vendor/fla/ops/utils/constant.py
+  s_b48477c1b9535c::t_254c40c9aee326 1-8
+cula/_vendor/fla/ops/utils/cumsum.py
+  s_b48477c1b9535c::t_d06f31bef8fa8f 1-253
+cula/_vendor/fla/ops/utils/index.py
+  s_b48477c1b9535c::t_93356eaa8d19bf 1-22
+cula/_vendor/fla/ops/utils/op.py
+  s_b48477c1b9535c::t_36adc3a610e2be 1-71
+cula/_vendor/fla/ops/utils/softplus.py
+  s_b48477c1b9535c::t_242ccfbd6e97b3 1-112
+cula/_vendor/fla/utils.py
+  s_b48477c1b9535c::t_7dc131bc5d72b0 1-176
+cula/distributed/__init__.py
+  s_b48477c1b9535c::t_2b0ce41e63d524 1-2,4,6-23,25-42
+cula/distributed/kda.py
+  s_b48477c1b9535c::t_209e04d281c940 1-989
+cula/distributed/plan.py
+  s_b48477c1b9535c::t_d4b9b2778af6db 1-187
+cula/distributed/redistribute.py
+  s_b48477c1b9535c::t_670496d31b13cf 1-183
+cula/distributed/thd_planner.py
+  s_b48477c1b9535c::t_1b047c38829ed9 1-1486
+cula/gdn2/__init__.py
+  s_b48477c1b9535c::t_248f9a54c46048 1-24
+cula/gdn2/prefill.py
+  s_b48477c1b9535c::t_670ddcdcb916fb 1-780
+cula/hybrid/__init__.py
+  s_b48477c1b9535c::t_64f0cca03e0c2a 1-38
+cula/hybrid/csa_cp.py
+  s_b48477c1b9535c::t_e1451417bf6cd8 1-295
+cula/hybrid/distributed_pool.py
+  s_b48477c1b9535c::t_992b4d066f24bc 1-275
+cula/hybrid/dsa.py
+  s_b48477c1b9535c::t_60a4b8c4027dbe 1-534
+cula/hybrid/index_pool.py
+  s_b48477c1b9535c::t_d76147cd9998f5 1-162
+cula/hybrid/plan.py
+  s_b48477c1b9535c::t_ebcda3140fec80 1-299
+cula/kda/README.md
+  s_b48477c1b9535c::t_9f705670922539 1-76
+cula/kda/__init__.py
+  s_b48477c1b9535c::t_b008d410a01d46 15,18,23-26,29-35,40-47,55-70,89-90
+cula/kda/_beta.py
+  s_b48477c1b9535c::t_539e0922264cd3 1-13
+cula/kda/_flashkda_arch.py
+  s_b48477c1b9535c::t_0dd8943d127db6 1-36
+cula/kda/_training_intra.py
+  s_b48477c1b9535c::t_b1971b8deb43a9 15,17,22-91,95-399,401,405,409-414,417-436,441-446,448-450,452-455,457-528,533-538,540-542,544-555,557-612,615,617,619-622,624-651,654-680,682-696
+cula/kda/chunk.py
+  s_b48477c1b9535c::t_d1ce025e7d9e06 18,20,25-29,32-33,54-55,63,67-73,80-82,122,144-145,166,216-217,224,240-241,265-267,277,279,281,286,290,296-299,302-310,312-316,319,328-331,340,342,345,347,349,353,355-361,364-384,387,389,395,398,400,402-403,405-407,413-414,416-423,430-461,465-469,478,482-483,493-503
+cula/kda/chunk_bwd.py
+  s_b48477c1b9535c::t_6cb2dfb1771437 17,19,25-30,34-40,42,47-122,161,407-413,433-434,501-504,553,555-577,583-584,650-654,673-674
+cula/kda/chunk_fwd.py
+  s_b48477c1b9535c::t_c26608f6004e39 15,17,19,21-30,32-123,149,151
+cula/kda/chunk_intra.py
+  s_b48477c1b9535c::t_3c367280bdb96f 2,4,6,10-14,30,32-56,58-80,83,85,88-89,91-102,104
+cula/kda/cp.py
+  s_b48477c1b9535c::t_3e90e27c2126f1 1-10
+cula/kda/cp_overlap.py
+  s_b48477c1b9535c::t_71c9cf21da3aa5 23,857
+cula/kda/flashkda.py
+  s_b48477c1b9535c::t_f3b3f904e6ff5c 2,4-6,9-74,76-82,87-109,111-115,117-139,141-158,160-168,172-176,179-191,193-196,199,202,218-219,224-226,230-240,248,250,252,255,257,260,262-269,271,273,275-276,279-282,284-296,300,302,304-308,310-333,336,349-357,359-362
+cula/kda/prefill.py
+  s_b48477c1b9535c::t_499ea366ab7a23 1-2,4,6,8,10,12,14-22,25-26,43-81,93-95
+cula/kernels/__init__.py
+  s_b48477c1b9535c::t_d723eae4449370 1-12
+cula/kernels/_lazy.py
+  s_b48477c1b9535c::t_3ea852176a2f43 1-17
+cula/kernels/kda.py
+  s_b48477c1b9535c::t_dc8f07dd19d656 1-64
+cula/kernels/lightning.py
+  s_b48477c1b9535c::t_e6c60dce63ae26 1-35
+cula/kernels/registry.py
+  s_b48477c1b9535c::t_50ad8eb66f988a 1-231
+cula/lightning/__init__.py
+  s_b48477c1b9535c::t_aa9d2875c121c8 22-23,27,31
+cula/lightning/la_decode_mtp.py
+  s_b48477c1b9535c::t_35071bcbc543a7 518-519,553,586
+cula/lightning/la_state_update_kvbuffer.py
+  s_b48477c1b9535c::t_731f18c46424b2 320,345,631
+cula/lightning/la_verify_kvbuffer.py
+  s_b48477c1b9535c::t_fa135404a49aef 64-65,341-342,708,1115
+cula/ops/__init__.py
+  s_b48477c1b9535c::t_3bee98863dff4e 16,21-24,30-33,41-56
+cula/ops/_mlir_compat.py
+  s_b48477c1b9535c::t_f2fda49b47ed4a 1-236
+cula/ops/_nvvm_compat.py
+  s_b48477c1b9535c::t_d34ddfd10016d4 1-48
+cula/ops/experimental/linear_attn_prototype.py
+  s_b48477c1b9535c::t_045d29c53b677c 1
+cula/ops/gdn2/__init__.py
+  s_b48477c1b9535c::t_4355fe23a216e9 1-4
+cula/ops/gdn2/sm90/__init__.py
+  s_b48477c1b9535c::t_7f8bdb4efc82ee 1-83
+cula/ops/gdn2/sm90/_common.py
+  s_b48477c1b9535c::t_f5daa940cb1ab5 1-291
+cula/ops/gdn2/sm90/collective_inverse_hmma.py
+  s_b48477c1b9535c::t_7c898c41e1fc97 1-399
+cula/ops/gdn2/sm90/cp_driver.py
+  s_b48477c1b9535c::t_8bee90ee6c8cd8 1-501
+cula/ops/gdn2/sm90/gdn2_k1_kernel.py
+  s_b48477c1b9535c::t_6ce7df0b449efd 1-1017
+cula/ops/gdn2/sm90/gdn2_k2_kernel.py
+  s_b48477c1b9535c::t_55e68358b490d2 1-880
+cula/ops/gdn2/sm90/prefill.py
+  s_b48477c1b9535c::t_89beafe9fce5f5 1-701
+cula/ops/kda/__init__.py
+  s_b48477c1b9535c::t_3834f8b3570f77 4,6-7,10
+cula/ops/kda/cp_mode.py
+  s_b48477c1b9535c::t_9aadb43de00e40 1-37
+cula/ops/kda/decode/cute.py
+  s_b48477c1b9535c::t_ac030cf96c22b8 13-15,26-27,127-137,184,201-202,246-264,283-287,296,375,460-489,511-515,525,562-664,688,730,830-843,891-904,907-918,943,965,1063-1076,1124-1137,1140-1149,1173,1191,1285-1298,1346-1367,1391,1409,1503-1516,1564-1585,1625,1636-1650,1674,1709,1720-1734,1758,1792,1803-1815,1838,1871,1882-1894,1917,1943-1951,1959,1986,2021,2023,2071,2096,2128,2167,2169,2217,2309-2310,2434-2441,2631-2660,2670,2741-2742,2758-2759,2893-2897,2907
+cula/ops/kda/decode/k1.py
+  s_b48477c1b9535c::t_ec98d1d2071bb7 1-439
+cula/ops/kda/decode/mtp.py
+  s_b48477c1b9535c::t_89e98a48d94bbc 28,207-212,1042,1053-1055,1279-1284,1759,1820-1826,1856
+cula/ops/kda/decode/mtp_conv.py
+  s_b48477c1b9535c::t_ebf921939996e9 1-1443
+cula/ops/kda/decode/mtp_conv_kvbuffer.py
+  s_b48477c1b9535c::t_14589df5efaf0f 1-1076
+cula/ops/kda/decode/mtp_kvbuffer.py
+  s_b48477c1b9535c::t_067677fbcb3e91 232-240,319-320,322,324,335-336,339,385-388,406,424-428,432-443,458-466,619-624,1142-1144,1583-1588
+cula/ops/kda/index.py
+  s_b48477c1b9535c::t_a809c448863ea3 1-124
+cula/ops/kda/sm100/akk_inv_fp32.py
+  s_b48477c1b9535c::t_beddf491bab5b4 1-278
+cula/ops/kda/sm100/akk_inv_tf32.py
+  s_b48477c1b9535c::t_fd06a5efebd4ec 1-607
+cula/ops/kda/sm100/bwd_intra.py
+  s_b48477c1b9535c::t_518358e0bfb55a 1-3832
+cula/ops/kda/sm100/bwd_wy_dqkg.py
+  s_b48477c1b9535c::t_1f91169ab944bb 26,1734,1824,1853,1922,1964,2069,2077,2082,2122,2147,2155,2459,2478,2482,2516,2522-2523,2540,2564,2568,2605,2610,2644,2683,2702,2792-2803,2979,2982,2984-2999,3092-3130
+cula/ops/kda/sm100/cp/chunk_delta_h.py
+  s_b48477c1b9535c::t_2b42091f0faa2d 1,463,563
+cula/ops/kda/sm100/cp/merge.py
+  s_b48477c1b9535c::t_a38a6c8baeb3a0 1,249-250,261,286,322,366,372,378,402-403,421,435,441-456
+cula/ops/kda/sm100/cp/pre_scan.py
+  s_b48477c1b9535c::t_acda11c4159e73 1,27,747,749,767,875,878,888,895,899,921,924,938-941,948,952,993,1051,1053,1121-1134
+cula/ops/kda/sm100/delta_h.py
+  s_b48477c1b9535c::t_8bcffc02484fb9 1,33-35,42,47-48,737,739-745,857,1043,1095,1097,1116,1292,1322,1325,1344,1351,1355,1380,1383,1418-1421,1428,1432,2053,2064-2065,2067,2107-2109
+cula/ops/kda/sm100/full_port.py
+  s_b48477c1b9535c::t_27261c58b9f9a6 1-215
+cula/ops/kda/sm100/fwd_o.py
+  s_b48477c1b9535c::t_68614b5f609bd0 1,81-82,713-730,1108-1109,1111,1136,1277,1283,1286,1313,1317,1320,1328,1339
+cula/ops/kda/sm100/intra_fused.py
+  s_b48477c1b9535c::t_2e4e64a3280f11 1-2430
+cula/ops/kda/sm100/policy.py
+  s_b48477c1b9535c::t_776c4aba8fa76e 4,14,18,20,22-24,27-28,33,41-42,44-51,54,56,58,60-61,67-68
+cula/ops/kda/sm100/recompute_wu.py
+  s_b48477c1b9535c::t_efb0402051f2bd 1-1476
+cula/ops/kda/sm80/fwd.py
+  s_b48477c1b9535c::t_923e055afd25e1 1-690
+cula/ops/kda/sm80/k1.py
+  s_b48477c1b9535c::t_5e4c1da15202a5 1-755
+cula/ops/kda/sm80/k2.py
+  s_b48477c1b9535c::t_41c8e9d37bcec8 1-730
+cula/ops/kda/sm90/__init__.py
+  s_b48477c1b9535c::t_e912006bb8cfde 1-4
+cula/ops/kda/sm90/_common.py
+  s_b48477c1b9535c::t_670362394113bf 1-52
+cula/ops/kda/sm90/bwd_intra.py
+  s_b48477c1b9535c::t_35f5c3299c1959 1-1530
+cula/ops/kda/sm90/bwd_wy_dqkg.py
+  s_b48477c1b9535c::t_490791e1b6cfe1 1-13,16-24,27,33,35-36,40-42,44-161,164-165,167,169-170,172-175,178-204,206-219,222-226,228-230,235-236,239-240,242-243,245-250,252,254-255,258-269,272-282,284-286,289-294,296-300,305-326,328-414,416-417,419,421-422,424-432,434-443,445-452,454-456,458-465,467-469,471-472,474-475,477-478,480-482,484-485,487-494,496-497,500-507,509-512,515-527,530-542,544-550,552-564,566-606,608-612,614-618,620-624,626-630,632-636,638-641,644-648,651-685,687-709,711-712,715-717,719-720,722-731,733-736,738-746,748-769,771-851,854-875,878-879,882-883,886-887,890-891,894-895,898-899,902-903,906-907,910-911,914-933,936-980,985-1010,1012,1014,1016-1017,1019,1022-1028,1030,1032-1045,1049-1085,1087-1110,1112-1118,1120,1122-1141,1143-1150,1152,1154-1170,1172-1179,1181,1183-1192,1195-1201,1204-1205,1207-1208,1210-1212,1214-1217,1219-1222,1225-1228,1231-1234,1237-1240,1243-1259,1261-1263,1265-1270,1273-1274,1276-1277,1279-1357,1359-1362,1364-1365,1367-1369,1371-1393,1395-1468,1470-1607,1609-1616,1618-1623,1625-1815,1817-1863,1865-1902,1904-1905,1907-2034,2036-2042,2044-2142,2144-2150,2152-2223,2225,2227-2228,2230-2231,2233-2236,2238-2240,2242-2251,2253-2352,2354-2399,2401-2456,2458-2518,2520-2568,2570-2585,2587-2617,2619-2644,2646-2649,2651-2653,2655-2658,2660-2673,2675-2677,2679-2688,2691-2801,2803,2805-2807,2810-2831,2833-2853,2855-2951,2953-2955,2958-2963,2965-2966,2968-2969,2971-2973,2975-2979,2982-3002,3004-3018,3020-3028,3030-3091,3093-3106,3108-3127,3129-3201,3203-3207,3209-3215,3217,3219-3226,3229-3265,3267-3310,3312-3338,3340-3417,3419,3422-3451,3453-3463,3465-3470,3472-3668,3671-3677,3679
+cula/ops/kda/sm90/cp/__init__.py
+  s_b48477c1b9535c::t_30376d3e35f6e8 1-14
+cula/ops/kda/sm90/cp/driver.py
+  s_b48477c1b9535c::t_449e5c3f8f6af7 2,4,6-9,11,13,15-62,68-70,74-83,89-90,94-96,98-100,106-107,111-112,114,117-171,177-231,234,236-290,292-331,334-370
+cula/ops/kda/sm90/cp/merge.py
+  s_b48477c1b9535c::t_3aec3e9198b8c0 16,18-19,21-22,24-27,30,32-35,37-102,104-130,133-197,200-242,245-257,259-261,264-367,370-440
+cula/ops/kda/sm90/cp/plan.py
+  s_b48477c1b9535c::t_d004300ddea276 1-145
+cula/ops/kda/sm90/cp/pre_scan.py
+  s_b48477c1b9535c::t_75fbcdee628d5c 1-716
+cula/ops/kda/sm90/fwd.py
+  s_b48477c1b9535c::t_28df2f8a05f009 1-572
+cula/ops/kda/sm90/k1.py
+  s_b48477c1b9535c::t_035c4d38544a2e 1-823
+cula/ops/kda/sm90/k2.py
+  s_b48477c1b9535c::t_c79c45238bd36d 1-997
+cula/ops/lightning/__init__.py
+  s_b48477c1b9535c::t_2bbde9aa91611a 5-35
+cula/ops/lightning/decode.py
+  s_b48477c1b9535c::t_c00c89407ddb36 46,426,511,575-583,585,589-683,727-728,733-742,764-765,767,769-776,782,794-841,864,866
+cula/ops/lightning/prefill.py
+  s_b48477c1b9535c::t_ff8a73f0deb15c 1-164
+cula/ops/lightning/prefill_sm100.py
+  s_b48477c1b9535c::t_258d70ba0588d8 1,65,711-713,839,845-846,869-873,1032-1034,1036-1041,1225,1245,1350-1357,1359,1408,1427,1449,1469,1489,1693-1696,1731-1750,1752-1789,1807-1810,1817,1821,1824,1830-1835,1841-1843,1846-1850,1859-1864,1869,1878,1883,1909,1913,1919,1923,1953-1960,1962-1997,1999-2004,2008,2150,2175,3044-3050
+cula/ops/lightning/prefill_sm80.py
+  s_b48477c1b9535c::t_86781565687bca 1-303
+cula/ops/lightning/prefill_sm90.py
+  s_b48477c1b9535c::t_9caad905d610be 1-5,10,12-13,15-62,66-67,69-193,195-235,239-324,327-441,443-465,467-487,489-513
+cula/ops/lightning/sm80/__init__.py
+  s_b48477c1b9535c::t_9761f1a1bf1c50 1-8
+cula/ops/lightning/sm80/prefill_kernel.py
+  s_b48477c1b9535c::t_0ec1349dd9cd80 1-510
+cula/ops/lightning/sm90/__init__.py
+  s_b48477c1b9535c::t_d88b519163a010 4
+cula/ops/lightning/sm90/prefill_kernel.py
+  s_b48477c1b9535c::t_0d67e641086d2a 1-1811
+cula/ops/lightning/sm90/schedule.py
+  s_b48477c1b9535c::t_e5514249b6e72d 1-236
+cula/ops/ptx.py
+  s_b48477c1b9535c::t_95bcb3bc4ed252 22-25,129
+cula/ops/sm100/ptx.py
+  s_b48477c1b9535c::t_ed4351224a5816 63-67,71-72,196,216,236,342,344,413,415,469,516,564,612
+cula/utils.py
+  s_b48477c1b9535c::t_f1a37934961972 1,26-35,37-41,61,210-213,215-221,223,233,237-242,245-246
+docs/CSA_CP_1M_REUSE_RESULTS.md
+  s_b48477c1b9535c::t_94d09bdb80e78e 1-197
+docs/CSA_CP_PLANNER_COST_RESULTS.md
+  s_b48477c1b9535c::t_91cf4fe81e2f3a 1-398
+docs/CSA_CP_PLAN_REUSE.md
+  s_b48477c1b9535c::t_ee3d0a016b6597 1-157
+docs/CSA_CP_SELECTION.md
+  s_b48477c1b9535c::t_7af69278caf8f3 1-193
+docs/CSA_CP_THREE_WAY_RESULTS.md
+  s_b48477c1b9535c::t_0eb5fa6906d111 1-322
+docs/CSA_CP_WINDOW_RESULTS.md
+  s_b48477c1b9535c::t_b1178f0ac1a440 1-145
+docs/HYBRID_CUDNN_RUNTIME.md
+  s_b48477c1b9535c::t_bdeedf7c047a6f 1-265
+docs/KDA_CSA_1M_OPTIMIZATION.md
+  s_b48477c1b9535c::t_423f8055364a1f 1-81
+docs/KERNEL_VALUE.md
+  s_b48477c1b9535c::t_7281ed893aa672 1-60
+docs/KIMI_CP_RUNTIME.md
+  s_b48477c1b9535c::t_5690b08f590dc5 1-236
+docs/THD_1M_STATISTICS_CASES.md
+  s_b48477c1b9535c::t_ccb2af02fb292c 1-114
+docs/THD_LAYOUT_PLANNER.md
+  s_b48477c1b9535c::t_8aa5f92419e859 1-240
+docs/THD_REDISTRIBUTION.md
+  s_b48477c1b9535c::t_7e333ee222c589 1-99
+docs/THD_SELECTION_RESULTS.md
+  s_b48477c1b9535c::t_0849b95e3cae7d 1-182
+docs/chunk_delta_h_pipeline.md
+  s_b48477c1b9535c::t_da27434adc283a 122-127
+docs/fwd_o_pipeline.md
+  s_b48477c1b9535c::t_836ec4fe8d2846 110-111,120
+docs/gdn2_sm90.md
+  s_b48477c1b9535c::t_187bace65bf6de 1-161
+docs/kda_sm100_cutedsl_fwd_status.md
+  s_b48477c1b9535c::t_0590e448b830de 1-126
+docs/lightning_attn_pipeline.md
+  s_b48477c1b9535c::t_77fbabe1746373 166-168,185
+docs/lightning_attn_sm90.md
+  s_b48477c1b9535c::t_030705809cce8f 1-191
+docs/results/csa_cp_1m_local_copy_20261117.json
+  s_b48477c1b9535c::t_43145f68682899 1-370
+docs/results/csa_cp_1m_reuse_20261117.json
+  s_b48477c1b9535c::t_baa74a70c593da 1-369
+docs/results/csa_cp_planner_cpu_20261117.json
+  s_b48477c1b9535c::t_e01d4b99547379 1-2416
+docs/results/csa_cp_planner_diagnostics_20261117.json
+  s_b48477c1b9535c::t_d8747a2493f7ee 1-432
+docs/results/csa_cp_preparation_20261116.json
+  s_b48477c1b9535c::t_a286e9ba043d2a 1-6770
+docs/results/csa_cp_preparation_tail_20261117.json
+  s_b48477c1b9535c::t_95858a5b294c5a 1
+docs/results/csa_cp_reuse_20261116.json
+  s_b48477c1b9535c::t_ef33706c925242 1-5340
+docs/results/csa_cp_three_way_20261116.json
+  s_b48477c1b9535c::t_9e8b7c2cc76278 1-3681
+docs/results/csa_cp_transport_local_20261117.json
+  s_b48477c1b9535c::t_c715a75c0cf47a 1-6341
+docs/results/csa_cp_windows_20261116.json
+  s_b48477c1b9535c::t_63fa698b1e46b7 1-5433
+docs/results/thd_selection_20261115.json
+  s_b48477c1b9535c::t_65d4eb389a74ab 1-6544
+docs/results/thd_selection_review_20261115.json
+  s_b48477c1b9535c::t_2ec37a6a547edb 1-281,283-382,384-483,485-494,496-585,587-705,707-806,808-907,909-1009,1011-1035,1037-1038
+pyproject.toml
+  s_b48477c1b9535c::t_990af2717df151 3,9,12,14-16,18,21-28,36,42-44
+scripts/build_wheel.sh
+  s_b48477c1b9535c::t_8fbc15eff6115a 27-29,43
+scripts/modal_validate.py
+  s_b48477c1b9535c::t_d41c3a37afc0c2 1-123
+tests/__init__.py
+  s_b48477c1b9535c::t_5bd7d55bb4880a 1-8
+tests/conftest.py
+  s_b48477c1b9535c::t_0269e973b2db52 1,7-23,29-42,44,46-57,73-74,79,81,83-84,92-94,99-102
+tests/lightning_attn_reference.py
+  s_b48477c1b9535c::t_94fbeefc62d3e8 15,17-29,34-38,40-46,49-98,102-126,128-165,167-171,173-283
+tests/test_chunk_wy_dqkg_sm90.py
+  s_b48477c1b9535c::t_a78db2a46e0a26 15,17-19,21,24,26-53,55-58,60-62,64-183,185-222,224-250,252,254-255,258-277,279-282,284,286,288-320,323-341,343-368,370-373,375,377-417,421-434,436-439,441-494,496-507,511-574,576-689
+tests/test_csa_cp_reuse.py
+  s_b48477c1b9535c::t_83d783eab8b8fd 1-91
+tests/test_csa_cp_selection.py
+  s_b48477c1b9535c::t_863efd83fc301a 1-293
+tests/test_csa_matrix_report.py
+  s_b48477c1b9535c::t_9056e0d20c958b 1-130
+tests/test_cutedsl_compat.py
+  s_b48477c1b9535c::t_d7ff8b7fc113be 15-16,18,20-22,25-27,29-196,198-199,201-206,208-209,211-220,223-230,233-239,241-315
+tests/test_cutedsl_mbarrier_init.py
+  s_b48477c1b9535c::t_ccd6e45207fabb 1-2,4-9,12-16,19-41,43-87,89-107
+tests/test_cutedsl_sync_invariants.py
+  s_b48477c1b9535c::t_7a0f5f00883c4b 1-270
+tests/test_cutedsl_tmem_reuse.py
+  s_b48477c1b9535c::t_542ed2c7bcd11e 1-78
+tests/test_device_capability_cache.py
+  s_b48477c1b9535c::t_3cc3726fd15692 1-107
+tests/test_full_csa_cp_metadata.py
+  s_b48477c1b9535c::t_fa0deaa3b71dca 1-57,59-112
+tests/test_gdn2_prefill_sm90.py
+  s_b48477c1b9535c::t_fe778650ff5fdd 1-1731
+tests/test_hybrid_distributed_pool.py
+  s_b48477c1b9535c::t_47e2dafd50e071 1-177
+tests/test_hybrid_dsa_cudnn.py
+  s_b48477c1b9535c::t_43ab5339a40d16 1-54
+tests/test_hybrid_dsa_helpers.py
+  s_b48477c1b9535c::t_98706c9f5e7a60 1-72
+tests/test_hybrid_dsa_plan.py
+  s_b48477c1b9535c::t_ed8e2f969d81ff 1-237
+tests/test_hybrid_index_pool_helpers.py
+  s_b48477c1b9535c::t_dce74c85c6d060 1-23
+tests/test_hybrid_index_pool_plan.py
+  s_b48477c1b9535c::t_a7eca4c98cc530 1-163
+tests/test_kda_bwd_intra_cutedsl.py
+  s_b48477c1b9535c::t_3fce6274233657 1-91
+tests/test_kda_bwd_intra_mma.py
+  s_b48477c1b9535c::t_93e0c026214d41 1-286
+tests/test_kda_bwd_wy_dqkg_sm90_gva.py
+  s_b48477c1b9535c::t_f23868528d4e27 1-123
+tests/test_kda_chunk_api_compat.py
+  s_b48477c1b9535c::t_2bdd52e661455e 1-270
+tests/test_kda_chunk_fla05.py
+  s_b48477c1b9535c::t_cade51faa75f8f 1-77
+tests/test_kda_conv_mtp.py
+  s_b48477c1b9535c::t_00d6512d84376f 1-424
+tests/test_kda_conv_mtp_kvbuffer.py
+  s_b48477c1b9535c::t_6a23af2c098713 1-482
+tests/test_kda_conv_mtp_sm80.py
+  s_b48477c1b9535c::t_ee550520047736 1-35
+tests/test_kda_decode.py
+  s_b48477c1b9535c::t_c858828aa40942 38-39,228,267,343,490-538
+tests/test_kda_decode_k1.py
+  s_b48477c1b9535c::t_397ba7bb0e2407 1,16-17,19,21-167
+tests/test_kda_decode_mtp.py
+  s_b48477c1b9535c::t_79daac7bdb07b4 30,34,48-49,386,741-791,892-974
+tests/test_kda_decode_sm80_fp16.py
+  s_b48477c1b9535c::t_2fa625be2f2535 1-188
+tests/test_kda_fixed_launch.py
+  s_b48477c1b9535c::t_a70acbb6e4277d 1-226
+tests/test_kda_flashkda_arch.py
+  s_b48477c1b9535c::t_c3d11f7f76314a 1-54
+tests/test_kda_flashkda_pipeline.py
+  s_b48477c1b9535c::t_b746a7dc8c4dda 1-65
+tests/test_kda_flashkda_sm100.py
+  s_b48477c1b9535c::t_717ab0623ae393 1-73
+tests/test_kda_flush_kvbuffer_sm80.py
+  s_b48477c1b9535c::t_a720183de6a7f5 1-79
+tests/test_kda_independent_benchmark.py
+  s_b48477c1b9535c::t_23954b1c2a3953 1-41
+tests/test_kda_packed_decode.py
+  s_b48477c1b9535c::t_78de8ffcf25373 38-39,86-89,144-147,162,175,333,811-867
+tests/test_kda_prefill_api.py
+  s_b48477c1b9535c::t_ada8bf3778fd9c 1-61
+tests/test_kda_prefill_sm80.py
+  s_b48477c1b9535c::t_3647c1c30b89d0 1-670
+tests/test_kda_sm100_chunk_vs_fla.py
+  s_b48477c1b9535c::t_68d85a710a3b83 26-28,30,41,55,58,239-240
+tests/test_kda_sm100_chunk_vs_naive.py
+  s_b48477c1b9535c::t_8eab5c33d0c929 26-28,31,42,235-237
+tests/test_kda_sm100_csrc_golden.py
+  s_b48477c1b9535c::t_0eff463124b919 1-77
+tests/test_kda_sm100_full_port_cutedsl.py
+  s_b48477c1b9535c::t_9a2ec29441bd78 1-163
+tests/test_kda_sm100_intra_fused_cutedsl.py
+  s_b48477c1b9535c::t_5ff036c6d4c5d8 1-150
+tests/test_kda_sm100_intracard_cp.py
+  s_b48477c1b9535c::t_063c3bca1783b2 49,54,60,94,137,163,226,258,261,289,429
+tests/test_kda_sm100_output.py
+  s_b48477c1b9535c::t_3a979abb7340c4 2,35,52,567
+tests/test_kda_sm100_recompute_wu_cutedsl.py
+  s_b48477c1b9535c::t_17c608232d67c2 1-118
+tests/test_kda_sm100_recurrence.py
+  s_b48477c1b9535c::t_badebcd8a9f73c 2,20,24,73-81,212,214-217,278
+tests/test_kda_sm90_intracard_cp.py
+  s_b48477c1b9535c::t_a8dba2d8e421ed 2,4,6-8,12-13,15-19,21-28,30-31,34-58,61-62,65-67,70-72,75-79,82-83,86-104,106-120,123-262,264-278,281,285-381,384-458,461-478,481-484,487-490,493-500,502,504-505,508-534,536-548
+tests/test_kda_sm90_prefill_vs_fla.py
+  s_b48477c1b9535c::t_6d0bf7dc004142 1-250
+tests/test_kda_sm90_prescan.py
+  s_b48477c1b9535c::t_3f99dc144d45f3 1-38
+tests/test_kda_standalone.py
+  s_b48477c1b9535c::t_0ac21f5a2b2278 1-246
+tests/test_kimi_cp_distributed.py
+  s_b48477c1b9535c::t_49fcf9b1d55658 1-114
+tests/test_kimi_cp_helpers.py
+  s_b48477c1b9535c::t_6ea9d862c0c8ab 1-664
+tests/test_kimi_cp_plan.py
+  s_b48477c1b9535c::t_e91c9239a4a692 1-128
+tests/test_la_decode_mtp.py
+  s_b48477c1b9535c::t_02edf8923f6c73 43-44,407
+tests/test_la_kvbuffer.py
+  s_b48477c1b9535c::t_d48d5b92c180c6 34-35,405
+tests/test_large_cp_emulation.py
+  s_b48477c1b9535c::t_0e10cae1784db2 1-73
+tests/test_large_cp_query_layout.py
+  s_b48477c1b9535c::t_eea1f9ff366080 1-66
+tests/test_lightning_attn_prefill_dispatch.py
+  s_b48477c1b9535c::t_6a805c2fd85629 1-309
+tests/test_lightning_attn_prefill_sm80.py
+  s_b48477c1b9535c::t_8737c971734bec 1-187
+tests/test_lightning_attn_prefill_sm90.py
+  s_b48477c1b9535c::t_901158d7830ebf 1-828
+tests/test_lightning_decode.py
+  s_b48477c1b9535c::t_d31ddd37a83e5c 35-36,198-231,247,378-512
+tests/test_lightning_decode_pool.py
+  s_b48477c1b9535c::t_6401a5dad5f390 33-34,124
+tests/test_lightning_sm100_prefill.py
+  s_b48477c1b9535c::t_502f206f1ac0a3 32,214-215,295-329
+tests/test_ptx_umma_masked.py
+  s_b48477c1b9535c::t_3371cb37ee2b68 1,59,192,274
+tests/test_ptx_umma_ws.py
+  s_b48477c1b9535c::t_9beca6aa4dfcaf 1,60,529
+tests/test_standalone_kernel_surface.py
+  s_b48477c1b9535c::t_75e9c4eaf53233 1-110
+tests/test_test_suite_profile.py
+  s_b48477c1b9535c::t_f38af79c6b3335 1-25
+tests/test_thd_1m_cases.py
+  s_b48477c1b9535c::t_a7420db58205bb 1-91
+tests/test_thd_cost_fit.py
+  s_b48477c1b9535c::t_a8e590f9139c90 1-226
+tests/test_thd_planner.py
+  s_b48477c1b9535c::t_30bedff4301d38 1-675
+tests/test_thd_redistribute.py
+  s_b48477c1b9535c::t_d599dc193c0dbf 1-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0d1e68d83caa2fdbf295e372cd8ad528012d1db8",
+  "prompts": {},
+  "sessions": {
+    "s_b48477c1b9535c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b5d9-e8f7-7682-b515-3505ebde756a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}
