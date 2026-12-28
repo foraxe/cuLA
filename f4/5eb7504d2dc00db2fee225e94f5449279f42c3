@@ -1,0 +1,22 @@
+cula/kda/cp_overlap.py
+  s_4ac95c6dc65f18::t_03b10ab3ac74ef 61,287-288,300,302-304,347
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f45eb7504d2dc00db2fee225e94f5449279f42c3",
+  "prompts": {},
+  "sessions": {
+    "s_4ac95c6dc65f18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb2e-1986-7c12-9e3c-15c7a193981b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "foraxe <73625538+foraxe@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03b10ab3ac74ef": 1
+  }
+}
