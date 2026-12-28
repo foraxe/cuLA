@@ -1,0 +1,19 @@
+cula/kda/cp_overlap.py
+  s_b48477c1b9535c::t_e93ebc52d6e052 717-732,735-737,786-788,1044-1047,1049-1051,1106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "dba0637ca7d16a53765b794e54465a73352bc9d9",
+  "prompts": {},
+  "sessions": {
+    "s_b48477c1b9535c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b5d9-e8f7-7682-b515-3505ebde756a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}
