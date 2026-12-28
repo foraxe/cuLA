@@ -1,0 +1,22 @@
+benchmarks/check_cp_nvshmem_graph.py
+  s_4ac95c6dc65f18::t_c521183bd2cc3b 20,23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8812fa878878ca40d55f37ef601534d445e71927",
+  "prompts": {},
+  "sessions": {
+    "s_4ac95c6dc65f18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb2e-1986-7c12-9e3c-15c7a193981b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "foraxe <73625538+foraxe@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c521183bd2cc3b": 4
+  }
+}
