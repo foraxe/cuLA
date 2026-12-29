@@ -1,0 +1,37 @@
+cula/kda/cp_overlap.py
+  s_4ac95c6dc65f18::t_2dcd4e5d09397f 67,431-432,435,443-444,447,451-463,1119,1141,1148-1149,1231-1232
+tests/test_cp_predecessor_nvshmem.py
+  s_4ac95c6dc65f18::t_1b1e76eea60ed4 6,23-24,27-37,43,107-108
+  s_4ac95c6dc65f18::t_fccbf50e2c89d7 106
+benchmarks/check_cp_receive_multistream.py
+  s_4ac95c6dc65f18::t_1b1e76eea60ed4 1-8,11-46,48-64,66-78
+  s_4ac95c6dc65f18::t_5d21e7b269a493 10
+  s_4ac95c6dc65f18::t_04e532809b3ac8 9,47,65
+benchmarks/check_cp_nvshmem_graph.py
+  s_4ac95c6dc65f18::t_fccbf50e2c89d7 16,35
+  s_4ac95c6dc65f18::t_91779e730cadbd 75-76
+docs/cp_overlap/nvshmem_predecessor_handoff.md
+  s_4ac95c6dc65f18::t_f1bf02f550161c 52,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f69571f52337b524c9d4bff53e32b3c36c161b12",
+  "prompts": {},
+  "sessions": {
+    "s_4ac95c6dc65f18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb2e-1986-7c12-9e3c-15c7a193981b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "foraxe <73625538+foraxe@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04e532809b3ac8": 6,
+    "t_5d21e7b269a493": 6,
+    "t_91779e730cadbd": 6,
+    "t_fccbf50e2c89d7": 6
+  }
+}
