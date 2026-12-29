@@ -1,0 +1,35 @@
+benchmarks/check_cp_nvshmem_multistream.py
+  s_4ac95c6dc65f18::t_db166da9f51d7d 2-27,35-68
+  s_4ac95c6dc65f18::t_61a5bb57b8d77a 28-34
+  s_4ac95c6dc65f18::t_3ce762a28a98bf 1
+benchmarks/check_cp_nvshmem_graph.py
+  s_4ac95c6dc65f18::t_3ce762a28a98bf 1,73
+  s_4ac95c6dc65f18::t_db166da9f51d7d 5,15-16,38-39,43-53,60-63,66-67
+tests/test_cp_predecessor_nvshmem.py
+  s_4ac95c6dc65f18::t_db166da9f51d7d 94-95
+cula/kda/cp_overlap.py
+  s_4ac95c6dc65f18::t_d2d2623a3bdfbb 409-412,465-466,476-478,715-716,772-773,801-802,827-828
+docs/cp_overlap/nvshmem_cp4_optimized_2026-07-22.md
+  s_4ac95c6dc65f18::t_59ea8256d23bfe 75
+docs/cp_overlap/nvshmem_predecessor_handoff.md
+  s_4ac95c6dc65f18::t_d6ae90e852cb55 46,50-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "de6556206e64b217db0a729e3dea39bf8b3628fa",
+  "prompts": {},
+  "sessions": {
+    "s_4ac95c6dc65f18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb2e-1986-7c12-9e3c-15c7a193981b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "foraxe <73625538+foraxe@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_61a5bb57b8d77a": 5
+  }
+}
